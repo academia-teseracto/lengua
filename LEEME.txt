@@ -1,0 +1,48 @@
+COMBO MAER · LENGUA · UNIDAD 3
+Sueños que se cumplen · Academia Teseracto
+
+CONTENIDO
+combos/suenos-que-se-cumplen/index.html
+  Actividad web autónoma. 160 preguntas en 8 temas y 4 niveles.
+combos/suenos-que-se-cumplen/guia.pdf
+  Guía desde cero: 5 páginas.
+combos/suenos-que-se-cumplen/examen-modelo.pdf
+  3 páginas, 40-45 minutos, 10 puntos.
+combos/suenos-que-se-cumplen/solucionario.pdf
+  3 páginas, soluciones y criterios de corrección.
+
+INTEGRACIÓN EN GITHUB PAGES (SIN INSTALAR GIT)
+1. Descomprime este ZIP.
+2. Abre el repositorio que contiene el portal de Lengua.
+3. En Add file > Upload files, arrastra la carpeta combos si no existe.
+   Si ya existe, arrastra solamente su subcarpeta suenos-que-se-cumplen
+   dentro de combos; no sustituyas ni elimines otros contenidos.
+   Conserva las rutas y comprueba que los 4 archivos estén juntos.
+4. Confirma los cambios (Commit changes) en la rama publicada.
+5. En el menú del portal, añade un enlace relativo desde la raíz:
+   <a href="./combos/suenos-que-se-cumplen/">Sueños que se cumplen · MAER</a>
+6. Tras la publicación, abre la ruta /combos/suenos-que-se-cumplen/
+   desde el dominio de tu portal. Comprueba los enlaces PDF.
+   No se presupone ningún nombre de repositorio ni URL.
+
+USO SIN PUBLICAR
+Descomprime y abre index.html en un navegador; los PDF están juntos.
+No requiere dependencias externas ni servidor. El guardado del progreso
+depende del navegador: usa Exportar JSON para transportarlo.
+No solicita nombres ni envía datos; el historial se guarda localmente.
+El solucionario es visible desde el menú; úsalo después del examen modelo.
+
+CONTENIDOS
+Formas personales y no personales; infinitivo, gerundio y participio;
+tres conjugaciones; raíz y desinencias; persona, número, tiempo y modo;
+regulares, irregulares (raíz, desinencia o ambas), defectivos y usos de haber;
+familias de palabras y campos semánticos; compuestas en una palabra y su
+acentuación; adverbios en -mente; fotografía, ciervo y trineo.
+El objetivo de convivencia relativo al ruido no se evalúa como gramática.
+Ejemplos y ejercicios originales basados en las fotos de la unidad.
+El examen es un modelo de práctica, no una predicción del examen real.
+
+PRUEBAS
+Validación de los 160 ítems y simulación de 32 rondas, corrección,
+pistas, repetición y persistencia de datos mediante JavaScript.
+Se revisaron las 11 páginas PDF renderizadas.
