@@ -1,14 +1,9 @@
-COLEGIO AGUSTINIANO · 1.º ESO · UD III · DICIEMBRE 2026
-VERSIÓN 3 · Cuaderno único con portada e índice general. Adaptada a las 30 fotografías del manual Revuela (SM).
+COLEGIO AGUSTINIANO · 3.º ESO · UNIDAD III · CLASES 01 Y 02
 
-01_Docente: guía de 7 clases, soluciones y registro interactivo A/B/C.
-02_Apuntes: cuaderno único del alumnado (23 páginas). Pág. 1: portada y temario general. Págs. 2–16: índice navegable, teoría y práctica de las siete clases de diciembre. Págs. 17–23: anexo opcional de apoyo y concentración. Para impresión ordinaria, seleccionar páginas 1–16. El mismo cuaderno se incluye en el portal como guia.pdf.
-03_Presentaciones: una presentación editable por clase; modo presentación para pulsar botones.
-04_Portal/1eso-ud3: carpeta publicable en GitHub Pages; index.html + data.js + guia.pdf.
-ABRIR_PRACTICA_WEB.html: versión local autocontenida del juego, con teoría, ejemplos, 84 preguntas y cuatro niveles. Abrir en navegador tras extraer el ZIP.
+PDF: portada, índice completo de la unidad y apuntes de ambas clases en un solo PDF. Guía docente separada (soluciones y tiempos).
+PowerPoint: dos archivos autónomos.
+GitHub: esta versión sustituye el módulo provisional para las dos primeras clases. Copia la carpeta 3eso a la raíz del repositorio lengua, integrándola sin borrar otros archivos. Se ha conservado la ruta propuesta https://academia-teseracto.github.io/lengua/3eso/ud3/; no se ha verificado su publicación ni se ha modificado el repositorio. Los botones funcionarán en esa ruta cuando se publique. Si el repositorio real tiene otra ruta, actualiza los enlaces. Para utilizar el juego ahora sin conexión, abre GitHub/3eso/ud3/index.html desde el ZIP extraído. Las otras cinco clases provisionales quedan en el paquete anterior.
 
-PUBLICACIÓN: en el repositorio academia-teseracto/lengua, conserva el index.html existente. Sube la carpeta 1eso-ud3 completa al directorio de publicación de Pages (si es main/raíz, a la raíz). Comprueba configuración en Settings > Pages. Ruta prevista: https://academia-teseracto.github.io/lengua/1eso-ud3/ . Los enlaces web de PDF/PPT usarán esa ruta tras publicar. Los botones internos de los documentos funcionan sin internet; la práctica local se abre desde ABRIR_PRACTICA_WEB.html.
+Fuentes: Revuela 3.º ESO, unidad 1.3, fotografías pp. 40-55; p. 42 en vídeo de baja resolución, p. 47 no recibida. Se evita reproducir íntegramente la lectura de Ernest Cline; se remite al libro. El contenido de la portada para el resto de la unidad corresponde a la planificación acordada, no a páginas aún cotejadas.
 
-FUENTES Y ALCANCE: páginas fotografiadas 36–49, 120–129 y 206–211. Lectura El marinero perdido, de Oliver Sacks: consultar el libro; las lecturas modelo y actividades C son originales. Las anotaciones asignan g/j al tema 4, coma y punto y coma al tema 5, punto/dos puntos/signos al tema 6. No se incluyen pp. 200–205; falta confirmar ortografía del tema 3. Dictados de consolidación, sin añadir reglas nuevas evaluables. Sustantivo formal, métrica y estrofas quedan para el siguiente tramo.
-
-No se han modificado el repositorio ni los porcentajes de evaluación. El registro del PDF guarda casillas localmente si se usa un lector compatible y se guarda una copia.
+38 preguntas de práctica con retroalimentación, progreso local y repaso de fallos.
