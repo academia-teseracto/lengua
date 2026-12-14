@@ -1,0 +1,27 @@
+REPARACIÓN DEL PORTAL DE LENGUA · ACADEMIA TESERACTO
+
+Repositorio: https://github.com/academia-teseracto/lengua (rama main).
+
+1. Abre index.html en la raíz de tu repositorio. Pulsa el lápiz de edición,
+   cambia el nombre de archivo a maer-anterior.html y confirma (Commit changes).
+   No cambies el contenido. Conserva los archivos guia.pdf, examen-modelo.pdf
+   y solucionario.pdf en la raíz; el material anterior los utiliza.
+2. Vuelve a la raíz del repositorio. Add file > Upload files.
+3. Descomprime este ZIP. Abre SUBIR_A_LENGUA y arrastra exactamente sus tres
+   elementos (index.html, 1eso y 3eso) a la zona de carga. No arrastres la
+   carpeta SUBIR_A_LENGUA ni el ZIP. Confirma los cambios en main.
+4. Settings > Pages: Deploy from a branch, main, / (root), si no estaba
+   configurado así. Comprueba el despliegue antes de probar los enlaces.
+5. Comprueba:
+   https://academia-teseracto.github.io/lengua/
+   https://academia-teseracto.github.io/lengua/1eso/ud3/
+   https://academia-teseracto.github.io/lengua/3eso/ud3/
+
+NO BORRAR 04_Portal, GitHub ni ABRIR_PRACTICA_WEB.html. Los dos accesos nuevos
+redirigen a los juegos existentes y conservan la consulta y el fragmento de
+cada enlace. Los archivos originales siguen donde están. El menú permite
+regresar al MAER anterior, siempre que se haya hecho el paso 1.
+Las unidades que no están publicadas aparecen inactivas de forma deliberada.
+
+La estructura de archivos se verificó en el repositorio. La publicación
+GitHub Pages no pudo verificarse desde esta sesión; comprueba el despliegue.
